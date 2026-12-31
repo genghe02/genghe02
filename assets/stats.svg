@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="314"
      viewBox="0 0 840 314" role="img" aria-labelledby="title desc">
   <title id="title">He Geng’s GitHub Stats</title>
-  <desc id="desc">5 stars across 11 public repositories. 46 contributions in the last year,
-    including 39 commits, across 11 active days. The pink arc shows the share of commits.</desc>
+  <desc id="desc">5 stars across 11 public repositories. 52 contributions in the last year,
+    including 45 commits, across 13 active days. The pink arc shows the share of commits.</desc>
   <defs>
     <radialGradient id="bg" cx="0.764" cy="0.500" r=".51">
       <stop stop-color="#31223f"/><stop offset="1" stop-color="#151421"/>
@@ -36,13 +36,13 @@
       <path d="M1 12h5.5m11 0H23M17.5 12a5.5 5.5 0 1 0-11 0 5.5 5.5 0 1 0 11 0" transform="translate(0 -19)" stroke="#ffdb70" stroke-width="2"
             stroke-linecap="round" stroke-linejoin="round" fill="none"/>
       <text x="38" font-size="20" font-weight="600">Commits<tspan dx="8" fill="#b7afcb" font-size="16" font-weight="400">· last year</tspan></text>
-      <text x="390" text-anchor="end" font-size="23" font-weight="700">39</text>
+      <text x="390" text-anchor="end" font-size="23" font-weight="700">45</text>
     </g>
     <g transform="translate(38 265)">
       <path d="M5 5h14q2 0 2 2v12q0 2-2 2H5q-2 0-2-2V7q0-2 2-2Zm-2 5h18M8 2v5m8-5v5M8.5 15.2l2.4 2.4 4.7-4.7" transform="translate(0 -19)" stroke="#ffdb70" stroke-width="2"
             stroke-linecap="round" stroke-linejoin="round" fill="none"/>
       <text x="38" font-size="20" font-weight="600">Active days<tspan dx="8" fill="#b7afcb" font-size="16" font-weight="400">· last year</tspan></text>
-      <text x="390" text-anchor="end" font-size="23" font-weight="700">11</text>
+      <text x="390" text-anchor="end" font-size="23" font-weight="700">13</text>
     </g>
     <g transform="translate(642 157) scale(1)">
       <use href="#spark" transform="translate(-129 -72)" fill="#ffdb70"/>
@@ -60,10 +60,10 @@
     </g>
     <circle r="97" fill="#191628" stroke="#472941" stroke-width="12"/>
     <circle r="97" fill="none" stroke="url(#arc)" stroke-width="12"
-            stroke-linecap="round" stroke-dasharray="516.72 610"
+            stroke-linecap="round" stroke-dasharray="527.43 610"
             transform="rotate(-90)" opacity="1"/>
     <g text-anchor="middle">
-      <text y="-14" fill="#b9fff5" font-size="56" font-weight="700">46</text>
+      <text y="-14" fill="#b9fff5" font-size="56" font-weight="700">52</text>
       <text y="15" fill="#f6f3ff" font-size="18" font-weight="600">contributions</text>
       <text y="39" fill="#c6bed9" font-size="16">in the last year</text>
     </g>
